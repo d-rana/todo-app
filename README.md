@@ -1,2 +1,3 @@
 # todo-app
-task remider
+
+A minimal Android TODO application.
